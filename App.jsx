@@ -14,7 +14,7 @@ export default function Exaple() {
 
       </View>
       </View>
-    </SafeAreaView>
+    </SafeAreaView> 
   );
 }
 const styles = StyleSheet.create({
